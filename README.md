@@ -1,7 +1,7 @@
-{{cookiecutter.project_name}}
+DATADEV
 ==============================
 
-{{cookiecutter.description}}
+Repositorio de Plantillas para Proyectos de Ciencia de Datos
 
 Project Organization
 ------------
